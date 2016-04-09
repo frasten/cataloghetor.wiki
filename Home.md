@@ -1,7 +1,10 @@
-Welcome to the cataloghetor wiki!
+# Cataloghetor
+***
 
-# Desiderata
-## Basic
+A wannabe full featured audio recordings organizer
+
+## Desiderata
+### Basic
 Supported files (uncompressed): wav, bwf, aiff, ...  
 Supported files (compressed): NONE !!  
 Audio playback  
@@ -22,7 +25,7 @@ Catalog audio files by:
         * take
         * roll
 
-## Extended
+### Extended
 * iXML support
 * planning ()
 * export to SoundCloud
